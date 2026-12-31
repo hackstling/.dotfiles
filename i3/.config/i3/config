@@ -17,7 +17,6 @@ exec_always --no-startup-id ~/.scripts/wallpaper.sh
 exec_always --no-startup-id systemctl --user import-environment DISPLAY
 exec_always --no-startup-id clipmenud
 bindsym $mod+Shift+v exec --no-startup-id clipmenu 
-bindsym $mod+space exec rofi -show window
 # Switch between US and Hungarian keyboard layouts
 exec_always --no-startup-id setxkbmap -layout us,hu -option grp:win_space_toggle
 
